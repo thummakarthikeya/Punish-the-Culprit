@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punish the Culprit</title>
+    <link rel="stylesheet" href="./finder.css">
+</head>
+<body>
+    <h1>Punish the Culprit</h1>
+    <h2>Fill the form to punish the culprit</h2>
+
+    <div class="container">
+        <form action="./punishment.html" >
+            
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Enter the culprit name" required>
+            
+            <label for="age">Age</label>
+            <input id="age" type="number" min="18" max="60" placeholder="Enter the culprit name age" required>
+            
+            <label>Enter the culprit Gender</label>
+            <div>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+            </div>
+            
+            <label for="mistake">Enter the culprit Mistake</label>
+            <input id="mistake" type="text" placeholder="Enter his mistake" required>
+            
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
